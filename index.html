@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -107,7 +107,7 @@
 
 .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 1rem;
     }
 
@@ -197,6 +197,72 @@
         flex-direction: column;
       }
     }
+
+    @page {
+      size: A4;
+      margin: 13mm 15mm;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+        font-size: 11pt;
+        line-height: 1.38;
+      }
+      .container {
+        max-width: none;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      header {
+        gap: 1.25rem;
+        padding-bottom: 0.7rem;
+        margin-bottom: 0.8rem;
+      }
+      .avatar {
+        width: 88px;
+        height: 88px;
+      }
+      .header-info h1 { font-size: 1.5rem; }
+      .header-info h2 { margin-bottom: 0.35rem; }
+      .contact-links { gap: 0.2rem 0.9rem; font-size: 10pt; }
+      section { margin-bottom: 0.8rem; }
+      section > p + p { margin-top: 0.4rem; }
+      h3 {
+        font-size: 1.05rem;
+        margin-bottom: 0.45rem;
+        break-after: avoid;
+      }
+      .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+      }
+      .skill-card {
+        padding: 0.45rem 0.7rem;
+        break-inside: avoid;
+      }
+      .skill-card strong { margin-bottom: 0.1rem; }
+      .skill-card p { font-size: 10pt; }
+      .job { margin-bottom: 0.9rem; break-inside: avoid; }
+      .job-header {
+        margin-bottom: 0.2rem;
+        break-after: avoid;
+      }
+      ul { font-size: 11pt; }
+      li {
+        margin-bottom: 0.2rem;
+        break-inside: avoid;
+      }
+      .simple-list li { margin-bottom: 0.15rem; }
+      footer {
+        margin-top: 0.6rem;
+        padding-top: 0.4rem;
+        font-size: 8pt;
+      }
+    }
   </style>
 </head>
 <body>
@@ -217,7 +283,7 @@
 
     <section>
       <h3>Professional Profile</h3>
-      <p>Software Engineer with over 8 years of experience building web and mobile applications from scratch. I specialize in real-time monitoring platforms and industrial software. I have a strong background in React, TypeScript, C#/.NET, and mobile development (Kotlin/React Native). I am comfortable taking full ownership of projects, making technical decisions, and solving complex concurrency and data availability problems.</p>
+      <p>Software Engineer with over 8 years of experience building web and mobile applications from scratch. I specialize in real-time monitoring platforms and industrial software. I have a strong background in React, TypeScript and C#/.NET, and experience in mobile development with React Native and Android. I am comfortable taking full ownership of projects, making technical decisions, and solving complex concurrency and data availability problems.</p>
       <p>I am also the founder of Loopeers, a P2P rental platform for the circular economy and a national finalist at ClimateLaunchpad 2026 Spain. Building it has taught me the other side of software: product decisions, trust and safety rules, and talking to potential users.</p>
     </section>
 
@@ -235,6 +301,10 @@
         <div class="skill-card">
           <strong>Architecture & Concepts</strong>
           <p>Event-Driven Architecture, System Reliability, API Design, Concurrency</p>
+        </div>
+        <div class="skill-card">
+          <strong>AI-Assisted Development</strong>
+          <p>Claude Code, GitHub Copilot</p>
         </div>
       </div>
     </section>
@@ -265,6 +335,7 @@
           <li><strong>Climate Innovation:</strong> Selected for the national final of ClimateLaunchpad 2026 Spain (Climate-KIC).</li>
           <li><strong>Product:</strong> Defining the pilot rules, MVP scope and trust model, and preparing a local pilot in Valencia.</li>
           <li><strong>Engineering:</strong> Building the MVP solo with Expo, React Native and Supabase.</li>
+          <li><strong>AI-Assisted Development:</strong> Designed a workflow with Claude Code agents for planning, coding, design and security review. I approve every plan and merge, critical logic is built test-first, and tests and risk checks run on every pull request.</li>
         </ul>
       </div>
 
@@ -274,7 +345,7 @@
           <span class="job-date">October 2018 - November 2022</span>
         </div>
         <ul>
-          <li><strong>Industrial Software:</strong> Developed mission-critical software (Android apps, ASP.NET APIs, SQL Server) for Ford assembly lines. Ensured real-time data synchronization between operator mobile devices and the factory's quality control system..</li>
+          <li><strong>Industrial Software:</strong> Developed mission-critical software (Android apps, ASP.NET APIs, SQL Server) for Ford assembly lines. Ensured real-time data synchronization between operator mobile devices and the factory's quality control system.</li>
           <li><strong>Incident Management:</strong> Worked directly on the factory floor, troubleshooting and fixing critical hardware and software issues under pressure to avoid stopping the production line.</li>
 <li><strong>Reporting & Visual Analytics:</strong> Built interactive dashboards and reporting systems featuring dynamic tables, data charts, and defect heatmaps for engineers to monitor real-time plant metrics.</li>        </ul>
       </div>
